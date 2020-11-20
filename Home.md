@@ -1,6 +1,6 @@
 Welcome to the fifa-invitational wiki!
 
-Getting started
+# Getting started
 
 ***
 
